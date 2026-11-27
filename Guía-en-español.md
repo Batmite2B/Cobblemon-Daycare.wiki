@@ -40,9 +40,9 @@ Al nacer, cada atributo recibe un IV de 0 a 31. Cuanto más alto sea el IV, mayo
 
   **EJEMPLO:** Una Eevee con 12 IV en PS lleva una Pesa recia. La terminal muestra 12 como mínimo y el huevo puede salir con 12 a 31 en PS. Si sale con 24, **el mínimo sube a 24 en cuanto la terminal genera el huevo**. No tienes que incubarlo ni usar esa cría como progenitora.
 
-  ![Eevee lleva la Pesa recia y la vista previa muestra 12 en PS bajo IVs mínimos](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
+  ![Eevee lleva la Pesa recia y la vista previa muestra 12 en PS (HP) bajo IVs mínimos (Minimum IVs)](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
 
-  El mínimo se guarda **por jugador en ese mundo o servidor**, no por patio, terminal ni especie. No baja al quitar el objeto. Para seguir subiéndolo, produce más huevos con el objeto recio de ese atributo.
+  El mínimo se guarda **por jugador en ese mundo o servidor**, no por patio, terminal ni especie. El mínimo sigue aplicándose a tus huevos aunque quites el objeto. **Solo se guarda un mínimo más alto si uno de los progenitores lleva el objeto recio de ese atributo y el huevo supera el mínimo anterior.** Puedes seguir con la misma pareja.
 
 - **Lazo Destino.** Aumenta de tres a cinco la cantidad de atributos de los que se pueden heredar IV de los padres. No garantiza IV perfectos.
 - **Piedra Eterna.** Si solo uno de los padres la lleva, la cría hereda su naturaleza. Si ambos la llevan y tienen naturalezas distintas, puede heredar cualquiera de las dos.
