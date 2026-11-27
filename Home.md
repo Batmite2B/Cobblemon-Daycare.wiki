@@ -60,7 +60,7 @@ An individual value (IV) is a number from 0 to 31 that a Pokémon receives at bi
 
 ## Habitats and progress
 
-The first habitat is unlocked by default. The terminal has four habitat tabs, and each unlocked habitat can run its own pair. Select a locked tab to see its price. Servers can configure those prices. The terminal’s heart indicates active breeding; the exclamation mark indicates that the egg tray needs attention.
+The first habitat is unlocked by default. The terminal has four habitat tabs, and each unlocked habitat can run its own pair. Select a locked tab to see its price. Servers can change the prices and payment item in [Server configuration](#server-configuration). The terminal’s heart indicates active breeding; the exclamation mark indicates that the egg tray needs attention.
 
 Habitats 2, 3, and 4 cost **64, 128, and 192 Relic Coins** by default. No extra economy mod is needed.
 
@@ -103,5 +103,31 @@ Each habitat exports through at most one terminal at a time. A village terminal 
 | Export off | Export on |
 | --- | --- |
 | ![Hopper with a red X](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/hopper-off.png) | ![Hopper with a green check mark](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/hopper-on.png) |
+
+## Server configuration
+
+Edit `config/cobblenursery.json` on the server, or in your Minecraft instance for singleplayer. Restart the server or reopen the world. Players joining a server do not need to copy its config. CobbleNursery creates the file if it does not exist and never rewrites it. Missing fields use their defaults; invalid values fall back and log a warning. The generated file uses short `//` comments, which the mod accepts.
+
+| Section | What you can change | Defaults |
+| --- | --- | --- |
+| Habitat unlocks | Payment item and prices for habitats II–IV | `cobblemon:relic_coin`, 64 / 128 / 192 |
+| `breeding` | Time per egg, storage per habitat, Ditto, and shiny odds | 300 seconds, 8 eggs, Ditto allowed, 1 in 4096 |
+| `incubation` | Time per 31 total IV points, minimum time, and nest capacity | 180 seconds, at least 60 seconds, 4 eggs |
+| `bonuses` | Shelter, light and caregiver percentages; required light; caregiver range, species and abilities | 15% / 15% / 30%, block light 10, range 16 blocks, and the [default caregiver list](#incubation-nests) |
+| `automation` | Toggle terminal export and nest intake independently | Both allowed; export still needs to be enabled for each habitat in the terminal |
+
+Use a registered item ID for `habitatUnlockItem`. A price of 0 makes that habitat free without skipping the unlock order. Lowering storage limits does not remove existing eggs or unlocks. A bonus percentage of 0 disables that bonus.
+
+**Example:** use emeralds to unlock habitats and produce one egg every three minutes. Any omitted settings keep their defaults.
+
+```json
+{
+  "habitatUnlockItem": "minecraft:emerald",
+  "habitatUnlockCosts": { "yard2": 16, "yard3": 32, "yard4": 48 },
+  "breeding": { "secondsPerEgg": 180 }
+}
+```
+
+[All setting names and ranges](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/habitat-unlock-costs.md) · [Full default file](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/cobblenursery.example.json)
 
 If you find a bug or have an idea for an addon, [open an issue](https://github.com/Batmite2B/CobbleNursery/issues).
