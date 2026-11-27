@@ -46,7 +46,7 @@ An individual value (IV) is a number from 0 to 31 that a Pokémon receives at bi
 
   ![Eevee holds a Power Weight, and the offspring preview shows 12 HP under Minimum IVs](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
 
-  The minimum is saved **per player in that world or server**, not per habitat, terminal, or species. It does not drop when you remove the item. To keep raising it, produce more eggs with the Power Item for that stat.
+  The minimum is saved **per player in that world or server**, not per habitat, terminal, or species. Your saved minimum still applies to eggs after you remove the item. **A higher minimum is saved only if a parent holds the Power Item for that stat and the egg rolls above the previous minimum.** You can keep using the same pair.
 
 - **Destiny Knot:** Increases the number of stats eligible for parental IV inheritance from three to five. It does not make those IVs perfect.
 - **Everstone:** If just one parent holds an Everstone, the offspring inherits that parent’s nature. When both hold one and their natures differ, either nature can be inherited.
