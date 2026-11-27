@@ -6,6 +6,8 @@ La Terminal de Crianza sirve para elegir padres y recoger huevos. Se fabrica con
 
 ![Terminal de Crianza con la pantalla encendida](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-in-world.png)
 
+![Receta 3 × 3 de la Terminal de Crianza en la mesa de trabajo](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-recipe.png)
+
 ## Tu primera cría
 
 1. Abre la terminal y pasa dos Pokémon compatibles de tu equipo al patio. Normalmente necesitas un macho y una hembra con un grupo huevo en común. La madre suele determinar la especie de la cría.
@@ -18,9 +20,13 @@ La Terminal de Crianza sirve para elegir padres y recoger huevos. Se fabrica con
 
 Selecciona un Pokémon o pasa el cursor sobre él para ver sus grupos huevo en el panel izquierdo. Busca al menos un grupo en común. Ditto puede criar con un Pokémon apto sin importar su sexo ni su grupo huevo. La cría será de la línea evolutiva del otro Pokémon. Dos Ditto no pueden criar entre sí.
 
-![Ficha de Togekiss, con Volador y Hada en la sección de grupos huevo al pie del panel](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-detail.png)
+**EJEMPLO:** Pikachu macho y Eevee hembra comparten el grupo huevo Campo.
 
-*EJEMPLO: Togekiss pertenece a los grupos huevo Volador y Hada.*
+![Pikachu y Eevee en el patio; la ficha de Eevee muestra el grupo Campo](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-pair.png)
+
+**EJEMPLO CON DITTO:** El mismo Pikachu macho puede criar con Ditto. La terminal muestra a Pichu como cría.
+
+![Ditto y Pikachu en el patio con Pichu en la vista previa de la cría](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-ditto.png)
 
 ## Atributos y herencia
 
@@ -29,8 +35,18 @@ Al nacer, cada atributo recibe un IV de 0 a 31. Cuanto más alto sea el IV, mayo
 **EJEMPLO:** Con un IV mínimo de 23 en PS, la cría tendrá entre 23 y 31 en ese atributo.
 
 - **Objetos recios.** Hay seis, uno por atributo. Equipa el objeto correspondiente a uno de los Pokémon para fijar el IV mínimo. Si una cría tiene un IV más alto, úsala para criar y equípale el objeto recio correspondiente. El mínimo guardado se conserva para las siguientes crías, incluso sin el objeto o si cambias de especie.
+
+  ![Los seis objetos recios en el inventario](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-items.png)
+
+  *De izquierda a derecha: Pesa recia (PS), Brazal recio (Ataque), Cinturón recio (Defensa), Lente recia (Ataque Especial), Banda recia (Defensa Especial) y Franja recia (Velocidad).*
+
 - **Lazo Destino.** Aumenta de tres a cinco la cantidad de atributos de los que se pueden heredar IV de los padres. No garantiza IV perfectos.
 - **Piedra Eterna.** Si solo uno de los padres la lleva, la cría hereda su naturaleza. Si ambos la llevan y tienen naturalezas distintas, puede heredar cualquiera de las dos.
+
+  ![Lazo Destino a la izquierda y Piedra Eterna a la derecha](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/destiny-knot-everstone.png)
+
+  *Lazo Destino (izquierda) y Piedra Eterna (derecha).*
+
 - **Movimientos huevo.** La cría puede heredar movimientos compatibles que conozcan los padres. La terminal muestra hasta cuatro.
 - **Habilidad y Poké Ball.** Pueden heredarse, pero el resultado depende de los padres. La terminal no garantiza una habilidad concreta.
 
@@ -39,6 +55,8 @@ Al nacer, cada atributo recibe un IV de 0 a 31. Cuanto más alto sea el IV, mayo
 El primer patio está desbloqueado. La terminal tiene cuatro pestañas y cada patio desbloqueado puede criar con su propia pareja. Selecciona una pestaña bloqueada para ver el precio. Los servidores pueden ajustar estos precios. El corazón de la terminal indica crianza activa y el signo de exclamación avisa de que hay que recoger huevos.
 
 Los patios 2, 3 y 4 cuestan **64, 128 y 192 monedas reliquia** por defecto. No necesitas un mod de economía adicional.
+
+![Vista previa del patio Océano bloqueado con el precio predeterminado de 64 monedas reliquia](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Nidos de Incubación
 
