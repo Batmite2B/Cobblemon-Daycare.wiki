@@ -36,13 +36,17 @@ Select or hover over a Pokémon in the terminal to see its Egg Group or Groups i
 
 An individual value (IV) is a number from 0 to 31 that a Pokémon receives at birth for each stat. Higher IVs improve their corresponding stats. A minimum IV is the lowest value the offspring can get for that stat.
 
-**Example:** If the minimum HP IV is 23, the offspring’s HP IV will be between 23 and 31.
-
-- **Power Items:** There are six, one per stat. Give a parent the matching Power Item to set the minimum for that stat. If you hatch a Pokémon with a higher IV, breed it with the corresponding Power Item to raise the minimum. Saved minimums apply to future offspring even without the item and across species.
+- **Power Items:** There are six, one per stat. Give the matching item to one of your Pokémon. Its IV for that stat is the next hatchling’s minimum, unless your saved minimum is already higher. Use the arrow on the terminal’s left panel to see the offspring’s **Minimum IVs**.
 
   ![All six Power Items shown in inventory slots](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-items.png)
 
   *Left to right: Power Weight (HP), Power Bracer (Attack), Power Belt (Defense), Power Lens (Sp. Atk), Power Band (Sp. Def), and Power Anklet (Speed).*
+
+  **Example:** An Eevee with 12 HP IV holds a Power Weight. The terminal shows 12 as the minimum, and the egg can roll 12–31 HP IV. If it rolls 24, **your saved minimum rises to 24 as soon as the terminal produces that egg**. You do not have to hatch it or breed that hatchling.
+
+  ![Eevee holds a Power Weight, and the offspring preview shows 12 HP under Minimum IVs](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
+
+  The minimum is saved **per player in that world or server**, not per habitat, terminal, or species. It does not drop when you remove the item. To keep raising it, produce more eggs with the Power Item for that stat.
 
 - **Destiny Knot:** Increases the number of stats eligible for parental IV inheritance from three to five. It does not make those IVs perfect.
 - **Everstone:** If just one parent holds an Everstone, the offspring inherits that parent’s nature. When both hold one and their natures differ, either nature can be inherited.
