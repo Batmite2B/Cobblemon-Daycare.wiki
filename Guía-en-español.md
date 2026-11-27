@@ -32,13 +32,17 @@ Selecciona un Pokémon o pasa el cursor sobre él para ver sus grupos huevo en e
 
 Al nacer, cada atributo recibe un IV de 0 a 31. Cuanto más alto sea el IV, mayor será el atributo. El IV mínimo es el menor valor posible para la cría.
 
-**EJEMPLO:** Con un IV mínimo de 23 en PS, la cría tendrá entre 23 y 31 en ese atributo.
-
-- **Objetos recios.** Hay seis, uno por atributo. Equipa el objeto correspondiente a uno de los Pokémon para fijar el IV mínimo. Si una cría tiene un IV más alto, úsala para criar y equípale el objeto recio correspondiente. El mínimo guardado se conserva para las siguientes crías, incluso sin el objeto o si cambias de especie.
+- **Objetos recios.** Hay seis, uno por atributo. Equipa el objeto correspondiente a uno de los Pokémon. Su IV en ese atributo se convierte en el mínimo de la próxima cría, salvo que ya tengas guardado uno más alto. En la terminal, usa la flecha de la ficha izquierda para ver los **IVs mínimos** de la cría prevista.
 
   ![Los seis objetos recios en el inventario](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-items.png)
 
   *De izquierda a derecha: Pesa recia (PS), Brazal recio (Ataque), Cinturón recio (Defensa), Lente recia (Ataque Especial), Banda recia (Defensa Especial) y Franja recia (Velocidad).*
+
+  **EJEMPLO:** Una Eevee con 12 IV en PS lleva una Pesa recia. La terminal muestra 12 como mínimo y el huevo puede salir con 12 a 31 en PS. Si sale con 24, **el mínimo sube a 24 en cuanto la terminal genera el huevo**. No tienes que incubarlo ni usar esa cría como progenitora.
+
+  ![Eevee lleva la Pesa recia y la vista previa muestra 12 en PS bajo IVs mínimos](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
+
+  El mínimo se guarda **por jugador en ese mundo o servidor**, no por patio, terminal ni especie. No baja al quitar el objeto. Para seguir subiéndolo, produce más huevos con el objeto recio de ese atributo.
 
 - **Lazo Destino.** Aumenta de tres a cinco la cantidad de atributos de los que se pueden heredar IV de los padres. No garantiza IV perfectos.
 - **Piedra Eterna.** Si solo uno de los padres la lleva, la cría hereda su naturaleza. Si ambos la llevan y tienen naturalezas distintas, puede heredar cualquiera de las dos.
