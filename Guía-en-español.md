@@ -74,11 +74,17 @@ Haz clic derecho en un huevo para consultar los bonos de incubación.
 
 | Bono | Condición | Progreso adicional |
 | --- | --- | ---: |
-| Refugio | El nido está en una habitación cerrada | 15 % |
+| Refugio | El nido tiene techo y protección en al menos tres lados | 15 % |
 | Luz | La luz de bloque sobre el nido es de al menos 10 | 15 % |
 | Cuidador | Hay un Pokémon apto a 16 bloques o menos | 30 % |
 
 Togepi, Exeggcute, Chansey, Blissey, Happiny, Vullaby, Togetic, Kangaskhan, Maushold y los Pokémon con Cuerpo Llama pueden cuidar el nido. Los bonos se acumulan. El reloj base sigue avanzando sin ti, pero el tiempo que el nido pase descargado no recibe bonos retroactivos.
+
+**EJEMPLO DE REFUGIO:** Construye un granero pequeño con techo de bloques completos y vallas a ambos lados y al fondo. Puedes dejar el frente abierto. Un techo solo no cuenta. Haz clic derecho en un huevo para comprobar el bono.
+
+![Granero abierto con techo y vallas en tres lados](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-example.png)
+
+[Ver el bono Refugio +15 % en el juego](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-active.png).
 
 ![Nidos con huevos y nidos apilados con andamios](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/stacked-incubation.png)
 
