@@ -10,6 +10,8 @@ The Nursery Terminal is where you assign parents and collect eggs. Craft one wit
 
 ![Nursery Terminal with its screen on](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-in-world.png)
 
+![Nursery Terminal recipe in the 3 × 3 crafting grid](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-recipe.png)
+
 ## Your first hatchling
 
 1. Open the Nursery Terminal and move two compatible Pokémon from your party into the habitat. Usually, you need a male and a female that share an Egg Group. The mother usually determines the offspring’s species.
@@ -22,9 +24,13 @@ The Nursery Terminal is where you assign parents and collect eggs. Craft one wit
 
 Select or hover over a Pokémon in the terminal to see its Egg Group or Groups in the left panel. Look for at least one shared group when choosing parents. Ditto can breed with an eligible Pokémon regardless of sex or Egg Group. The offspring comes from the other Pokémon’s evolutionary line. Two Ditto cannot breed with each other.
 
-![Togekiss’s details, with Flying and Fairy listed under Egg Group at the bottom](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-detail.png)
+**Example:** A male Pikachu and a female Eevee share the Field Egg Group.
 
-*Example: Togekiss belongs to the Flying and Fairy Egg Groups.*
+![Pikachu and Eevee in the habitat, with Field shown in Eevee’s details](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-pair.png)
+
+**Ditto example:** The same male Pikachu can breed with Ditto. The terminal shows Pichu as the offspring.
+
+![Ditto and Pikachu in the habitat with Pichu in the offspring preview](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-ditto.png)
 
 ## Stats and inheritance
 
@@ -33,8 +39,18 @@ An individual value (IV) is a number from 0 to 31 that a Pokémon receives at bi
 **Example:** If the minimum HP IV is 23, the offspring’s HP IV will be between 23 and 31.
 
 - **Power Items:** There are six, one per stat. Give a parent the matching Power Item to set the minimum for that stat. If you hatch a Pokémon with a higher IV, breed it with the corresponding Power Item to raise the minimum. Saved minimums apply to future offspring even without the item and across species.
+
+  ![All six Power Items shown in inventory slots](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-items.png)
+
+  *Left to right: Power Weight (HP), Power Bracer (Attack), Power Belt (Defense), Power Lens (Sp. Atk), Power Band (Sp. Def), and Power Anklet (Speed).*
+
 - **Destiny Knot:** Increases the number of stats eligible for parental IV inheritance from three to five. It does not make those IVs perfect.
 - **Everstone:** If just one parent holds an Everstone, the offspring inherits that parent’s nature. When both hold one and their natures differ, either nature can be inherited.
+
+  ![Destiny Knot on the left and Everstone on the right](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/destiny-knot-everstone.png)
+
+  *Destiny Knot (left) and Everstone (right).*
+
 - **Egg Moves:** The offspring can inherit compatible Egg Moves known by its parents. The terminal can display up to four.
 - **Ability and Poké Ball:** These can be inherited, but the exact outcome depends on the parents. The terminal does not guarantee a particular ability.
 
@@ -43,6 +59,8 @@ An individual value (IV) is a number from 0 to 31 that a Pokémon receives at bi
 The first habitat is unlocked by default. The terminal has four habitat tabs, and each unlocked habitat can run its own pair. Select a locked tab to see its price. Servers can configure those prices. The terminal’s heart indicates active breeding; the exclamation mark indicates that the egg tray needs attention.
 
 Habitats 2, 3, and 4 cost **64, 128, and 192 Relic Coins** by default. No extra economy mod is needed.
+
+![Preview of the locked Ocean habitat at its default price of 64 Relic Coins](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Incubation Nests
 
