@@ -102,19 +102,13 @@ Cada patio exporta por una sola terminal a la vez. Puedes criar en una terminal 
 
 ## Configuración del servidor
 
-Edita `config/cobblenursery.json` en el servidor o, si juegas solo, en tu instancia de Minecraft. Reinicia el servidor o vuelve a abrir el mundo. Si juegas en un servidor, no necesitas copiar su config. El mod crea el archivo si no existe y nunca lo sobrescribe. Los ajustes omitidos usan sus valores por defecto; si un valor no es válido, el mod usa el predeterminado y registra un aviso. El archivo nuevo trae comentarios breves con `//`.
+Edita `config/cobblenursery.json` en el servidor o en tu instancia si juegas solo. Reinicia el servidor o vuelve a abrir el mundo para aplicar los cambios.
 
-| Sección | Qué puedes cambiar | Valores por defecto |
-| --- | --- | --- |
-| Desbloqueo de patios | Ítem de pago y precios de los patios II–IV | `cobblemon:relic_coin`, 64 / 128 / 192 |
-| `breeding` | Tiempo por huevo, cupo por patio, Ditto y probabilidad shiny | 300 segundos, 8 huevos, Ditto permitido, 1 entre 4096 |
-| `incubation` | Tiempo por cada 31 puntos de IV totales, tiempo mínimo y cupo por nido | 180 segundos, mínimo de 60 segundos, 4 huevos |
-| `bonuses` | Porcentaje de refugio, luz y cuidador; luz mínima; radio, especies y habilidades de cuidadores | 15% / 15% / 30%, luz de bloque 10, radio de 16 bloques y [lista de cuidadores](#nidos-de-incubación) |
-| `automation` | Permitir por separado la salida por tolva de la terminal y la entrada al nido | Ambas permitidas; la salida se sigue activando por patio en la terminal |
+- **Patios:** cambia la moneda y el precio de los patios II a IV. Un precio de `0` deja el patio gratis, pero igual tienes que desbloquearlos en orden.
+- **Crianza e incubación:** ajusta los tiempos, los cupos, la probabilidad de crías shiny y si se permite criar con Ditto.
+- **Bonos y tolvas:** ajusta los bonos del nido y sus requisitos, o habilita por separado la salida de huevos de la terminal y la entrada al nido.
 
-`habitatUnlockItem` acepta un ID de un ítem registrado. Un precio de 0 hace gratis el patio sin saltarse el orden. Bajar el cupo no borra huevos ni vuelve a bloquear patios. Un porcentaje de 0 desactiva ese bono.
-
-**Ejemplo:** usar esmeraldas para desbloquear patios y producir un huevo cada tres minutos. Lo que no se indique conserva su valor por defecto.
+**Ejemplo:** cobrar esmeraldas y producir un huevo cada tres minutos.
 
 ```json
 {
@@ -124,4 +118,4 @@ Edita `config/cobblenursery.json` en el servidor o, si juegas solo, en tu instan
 }
 ```
 
-[Claves y rangos](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/habitat-unlock-costs.md) · [Archivo completo con valores por defecto](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/cobblenursery.example.json)
+[Valores por defecto](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/cobblenursery.example.json) · [Claves y rangos](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/habitat-unlock-costs.md)
