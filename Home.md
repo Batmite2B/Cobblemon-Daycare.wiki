@@ -1,12 +1,12 @@
 # Player Guide
 
-CobbleNursery adds Pokémon breeding and egg incubation to Cobblemon. It is made for **Minecraft 1.21.1**, **Fabric**, and **Cobblemon 1.8.x**.
+**Minecraft 1.21.1 · Fabric · Cobblemon 1.8.x**
 
 [Guía en español](https://github.com/Batmite2B/CobbleNursery/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
 
 ## Find or craft a nursery
 
-The Nursery Terminal is where you assign parents and collect eggs. Craft one with four iron ingots, two redstone dust, one copper ingot, one smooth stone and a Cobblemon Monitor. You may also find terminals in some Cobblemon Pokémon Centers. For the nest recipe, see [Incubation Nests](#incubation-nests).
+Look for a Nursery Terminal in Cobblemon Pokémon Centers, or craft one with 4 iron ingots, 2 redstone dust, 1 copper ingot, 1 smooth stone, and a Cobblemon Monitor. See [Incubation Nests](#incubation-nests) for the nest recipe.
 
 ![Nursery Terminal with its screen on](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-in-world.png)
 
@@ -14,77 +14,71 @@ The Nursery Terminal is where you assign parents and collect eggs. Craft one wit
 
 ## Your first hatchling
 
-1. Open the Nursery Terminal and move two compatible Pokémon from your party into the habitat. Usually, you need a male and a female that share an Egg Group. The mother usually determines the offspring’s species.
-2. Select **Start**. The panel shows the expected offspring and any eligible Egg Moves. Click the egg slot to collect eggs as they appear.
-3. Place an egg in an Incubation Nest. Right-click the egg to check its time remaining or collect the hatchling when it’s ready.
+1. Move two [compatible Pokémon](#egg-groups-and-ditto) from your party into a habitat.
+2. Press **Start**, then collect eggs from the egg slot. The left panel previews the offspring.
+3. Put an egg in a nest. Right-click it to check the timer or collect the hatchling.
 
 ![Togepi in the offspring preview, two parents in the habitat, and one egg in the collection slot beside Stop](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/first-hatchling.png)
 
 ## Egg Groups and Ditto
 
-Select or hover over a Pokémon in the terminal to see its Egg Group or Groups in the left panel. Look for at least one shared group when choosing parents. Ditto can breed with an eligible Pokémon regardless of sex or Egg Group. The offspring comes from the other Pokémon’s evolutionary line. Two Ditto cannot breed with each other.
+Hover over a Pokémon in the terminal to see its Egg Groups. Pair a male and a female that share a group; the mother usually determines the species.
 
-**Example:** A male Pikachu and a female Eevee share the Field Egg Group.
+**Example:** Male Pikachu and female Eevee share Field.
 
 ![Pikachu and Eevee in the habitat, with Field shown in Eevee’s details](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-pair.png)
 
-**Ditto example:** The same male Pikachu can breed with Ditto. The terminal shows Pichu as the offspring.
+Ditto can breed with an eligible Pokémon regardless of sex or Egg Group, but not with another Ditto. The offspring comes from the other Pokémon’s line. **Example:** Ditto and Pikachu produce Pichu.
 
 ![Ditto and Pikachu in the habitat with Pichu in the offspring preview](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-ditto.png)
 
 ## Stats and inheritance
 
-An individual value (IV) is a number from 0 to 31 that a Pokémon receives at birth for each stat. Higher IVs improve their corresponding stats. A minimum IV is the lowest value the offspring can get for that stat.
+Each stat has an IV from 0 to 31. Higher IVs improve that stat.
 
-- **Power Items:** There are six, one per stat. The equipped parent’s IV is the minimum for that stat. Use the arrow on the terminal’s left panel to see the offspring’s **Minimum IVs**.
+- **Power Items** set a minimum for the matching stat based on the holder’s IV. Use the arrow on the left panel to see the offspring’s **Minimum IVs**.
 
   ![All six Power Items shown in inventory slots](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-items.png)
 
-  *Left to right: Power Weight (HP), Power Bracer (Attack), Power Belt (Defense), Power Lens (Sp. Atk), Power Band (Sp. Def), and Power Anklet (Speed).*
+  *Left to right: Power Weight (HP), Power Bracer (Attack), Power Belt (Defense), Power Lens (Sp. Atk), Power Band (Sp. Def), Power Anklet (Speed).*
 
-  **Example:** An Eevee with 12 HP IV holds a Power Weight. Its eggs can roll 12–31 HP IV. If one rolls 24, that hatchling keeps its 24, but the same pair’s next egg still has a minimum of 12. To raise the minimum to 24, hatch that egg, use the hatchling as a parent, and give it the Power Weight.
+  **Example:** An Eevee with 12 HP IV holds a Power Weight, so its eggs can roll 12–31 HP IV. If one hatches with 24, the minimum stays at 12 until you use that hatchling as a parent and give it the Power Weight. Changing parents or items does not affect eggs you already have.
 
   ![Eevee holds a Power Weight, and the offspring preview shows 12 HP under Minimum IVs](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
 
-  The minimum depends on the current pair and their items. It is not saved per player or carried over to another pair. Swapping parents or removing the item only affects future eggs.
-
-- **Destiny Knot:** Increases the number of stats eligible for parental IV inheritance from three to five. It does not make those IVs perfect.
-- **Everstone:** If just one parent holds an Everstone, the offspring inherits that parent’s nature. When both hold one and their natures differ, either nature can be inherited.
+- **Destiny Knot** increases parental IV inheritance from three stats to five.
+- **Everstone** passes down the holder’s nature. If both parents hold one and their natures differ, either can pass down.
 
   ![Destiny Knot on the left and Everstone on the right](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/destiny-knot-everstone.png)
 
-  *Destiny Knot (left) and Everstone (right).*
-
-- **Egg Moves:** The offspring can inherit compatible Egg Moves known by its parents. The terminal can display up to four.
-- **Ability and Poké Ball:** These can be inherited, but the exact outcome depends on the parents. The terminal does not guarantee a particular ability.
+- **Egg Moves:** the terminal previews up to four eligible moves known by the parents.
+- **Ability and Poké Ball** can pass down, but the preview does not guarantee an ability.
 
 ## Habitats and progress
 
-The first habitat is unlocked by default. The terminal has four habitat tabs, and each unlocked habitat can run its own pair. Select a locked tab to see its price. Servers can change the prices and payment item in [Server configuration](#server-configuration). The terminal’s heart indicates active breeding; the exclamation mark indicates that the egg tray needs attention.
-
-Habitats 2, 3, and 4 cost **64, 128, and 192 Relic Coins** by default. No extra economy mod is needed.
+You start with habitat I. Each unlocked habitat can run its own pair. Select a locked tab to see its price; see [Server configuration](#server-configuration) for the defaults and how to change them. A heart means breeding is active; an exclamation mark means the egg tray needs attention.
 
 ![Preview of the locked Ocean habitat at its default price of 64 Relic Coins](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Incubation Nests
 
-To craft an Incubation Nest, place **one hay bale** in the center of the crafting grid and **seven sticks** around it. Leave the top-middle slot empty.
+Put a hay bale in the center of the crafting grid and seven sticks around it, leaving the top-middle slot empty.
 
 ![Incubation Nest recipe with a hay bale in the center, seven sticks around it, and the top-middle slot empty](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/incubation-nest-recipe.png)
 
-A nest holds up to four eggs. Incubation advances while you are offline, and eggs with higher IVs generally take longer. Put the nest on a supporting block. Scaffolding lets you stack nests vertically.
+A nest holds up to four eggs by default. Eggs with higher IVs take longer. Nests need support underneath; use scaffolding to stack them. The base timer runs offline.
 
-Right-click an egg to see the active incubation bonuses:
+Right-click an incubating egg to check and activate any bonuses it qualifies for. They stack, but time spent unloaded does not earn bonus progress.
 
-| Bonus | Condition | Extra progress |
+| Bonus | Requirement | Extra progress |
 | --- | --- | ---: |
-| Shelter | The nest has a roof above it and protection on at least three sides | 15% |
-| Light | Block light above the nest is at least 10 | 15% |
-| Caregiver | An eligible Pokémon is within 16 blocks | 30% |
+| Shelter | Roof and protection on at least three sides | 15% |
+| Light | Block light of at least 10 above the nest | 15% |
+| Caregiver | An eligible Pokémon out of its ball within 16 blocks | 30% |
 
-Caregivers include Togepi, Exeggcute, Chansey, Blissey, Happiny, Vullaby, Togetic, Kangaskhan, Maushold, and Pokémon with Flame Body. These bonuses can stack. The base timer still runs offline, but time spent unloaded does not receive retroactive bonus progress.
+**Caregivers:** Togepi, Exeggcute, Chansey, Blissey, Happiny, Vullaby, Togetic, Kangaskhan, Maushold, or a Pokémon with Flame Body. A player’s Pokémon counts; a wild one doesn’t.
 
-**Shelter example:** Build a small barn with a solid roof and fences along both sides and the back. Leave the front open. A roof alone does not count. Right-click an egg to verify the Shelter bonus.
+**Shelter example:** a solid roof and fences on both sides and the back leave the front open.
 
 ![Open-front barn with roof and fences on three sides](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-example.png)
 
@@ -94,11 +88,9 @@ Caregivers include Togepi, Exeggcute, Chansey, Blissey, Happiny, Vullaby, Togeti
 
 ## Hopper automation
 
-1. Place your own Nursery Terminal above a hopper.
-2. Open the terminal, select an unlocked habitat, and turn on its hopper toggle. Export starts disabled. Only the person who placed the terminal can configure its export.
-3. Route the hopper into storage or into an Incubation Nest. An Incubation Nest can accept matching-owner eggs when it already has eggs inside. To hatch an egg, still interact with it yourself.
+Place your terminal over a hopper, select an unlocked habitat and turn on its hopper toggle. Only the player who placed the terminal can do this, so village terminals can’t export eggs. A habitat can export through one terminal at a time.
 
-Each habitat exports through at most one terminal at a time. A village terminal can still be used for breeding, but it cannot be configured for hopper export.
+Route eggs to storage or an Incubation Nest. If a nest already has eggs, the incoming eggs must have the same owner.
 
 | Export off | Export on |
 | --- | --- |
@@ -108,9 +100,15 @@ Each habitat exports through at most one terminal at a time. A village terminal 
 
 Edit `config/cobblenursery.json` on the server, or in your instance for singleplayer. Restart the server or reopen the world to apply changes.
 
-- **Habitats:** set the payment item and the prices for habitats II through IV. A price of `0` makes a habitat free, but you still unlock them in order.
-- **Breeding and incubation:** adjust timers, egg capacity, shiny odds, and whether Ditto can breed.
-- **Bonuses and hoppers:** tune incubation boosts and their requirements, or enable terminal export and nest intake separately.
+| Setting | What it controls | Default |
+| --- | --- | --- |
+| Habitat unlocks | Payment item and prices for habitats II–IV | Relic Coins: 64 / 128 / 192 |
+| `breeding` | Egg timer, storage per habitat, Ditto, shiny odds | 5 min, 8 eggs, Ditto on, 1 in 4096 |
+| `incubation` | Time per 31 total IV points, minimum time, eggs per nest | 3 min, 1 min, 4 eggs |
+| `bonuses` | Boosts, block light and eligible caregivers | [Incubation bonus table](#incubation-nests) |
+| `automation` | Hopper export at the terminal and intake at the nest | Both allowed |
+
+Set a habitat price to `0` to make it free. Habitats still unlock in order.
 
 **Example:** charge emeralds and produce an egg every three minutes.
 
