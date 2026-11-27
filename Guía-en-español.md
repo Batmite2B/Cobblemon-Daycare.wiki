@@ -1,4 +1,4 @@
-[Inicio de la wiki](https://github.com/Batmite2B/CobbleNursery/wiki) · [English](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide)
+[English](https://github.com/Batmite2B/CobbleNursery/wiki)
 
 ## Consigue una terminal y un nido
 
