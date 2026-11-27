@@ -2,7 +2,7 @@
 
 ## Consigue una terminal y un nido
 
-La Terminal de Crianza sirve para elegir padres y recoger huevos. Se fabrica con cuatro lingotes de hierro, dos polvos de redstone, un lingote de cobre, una piedra lisa y un monitor de Cobblemon. También puedes encontrar terminales en algunos Centros Pokémon. Para fabricar un Nido de Incubación necesitas siete palos y una paca de heno.
+La Terminal de Crianza sirve para elegir padres y recoger huevos. Se fabrica con cuatro lingotes de hierro, dos polvos de redstone, un lingote de cobre, una piedra lisa y un monitor de Cobblemon. También puedes encontrar terminales en algunos Centros Pokémon. Para la receta del nido, consulta [Nidos de Incubación](#nidos-de-incubación).
 
 ![Terminal de Crianza con la pantalla encendida](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-in-world.png)
 
@@ -59,6 +59,10 @@ Los patios 2, 3 y 4 cuestan **64, 128 y 192 monedas reliquia** por defecto. No n
 ![Vista previa del patio Océano bloqueado con el precio predeterminado de 64 monedas reliquia](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Nidos de Incubación
+
+Para fabricar un nido, coloca **una paca de heno** en el centro de la mesa de trabajo y **siete palos** alrededor. Deja vacía la casilla superior central.
+
+![Receta del Nido de Incubación con una paca de heno en el centro, siete palos alrededor y la casilla superior central vacía](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/incubation-nest-recipe.png)
 
 Un nido admite hasta cuatro huevos. La incubación avanza aunque no estés conectado. Los huevos con IV más altos suelen tardar más. Coloca el nido sobre un bloque de apoyo. Puedes apilar nidos usando andamios.
 
