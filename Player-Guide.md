@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Batmite2B/CobbleNursery/wiki) · [Guía en español](https://github.com/Batmite2B/CobbleNursery/wiki/Guia-en-espanol)
+[Wiki home](https://github.com/Batmite2B/CobbleNursery/wiki) · [Guía en español](https://github.com/Batmite2B/CobbleNursery/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
 
 ## Find or craft a nursery
 
