@@ -6,7 +6,7 @@ CobbleNursery adds Pokémon breeding and egg incubation to Cobblemon. It is made
 
 ## Find or craft a nursery
 
-The Nursery Terminal is where you assign parents and collect eggs. Craft one with four iron ingots, two redstone dust, one copper ingot, one smooth stone and a Cobblemon Monitor. You may also find terminals in some Cobblemon Pokémon Centers. Craft an Incubation Nest with seven sticks and a hay bale.
+The Nursery Terminal is where you assign parents and collect eggs. Craft one with four iron ingots, two redstone dust, one copper ingot, one smooth stone and a Cobblemon Monitor. You may also find terminals in some Cobblemon Pokémon Centers. For the nest recipe, see [Incubation Nests](#incubation-nests).
 
 ![Nursery Terminal with its screen on](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-in-world.png)
 
@@ -63,6 +63,10 @@ Habitats 2, 3, and 4 cost **64, 128, and 192 Relic Coins** by default. No extra 
 ![Preview of the locked Ocean habitat at its default price of 64 Relic Coins](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Incubation Nests
+
+To craft an Incubation Nest, place **one hay bale** in the center of the crafting grid and **seven sticks** around it. Leave the top-middle slot empty.
+
+![Incubation Nest recipe with a hay bale in the center, seven sticks around it, and the top-middle slot empty](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/incubation-nest-recipe.png)
 
 A nest holds up to four eggs. Incubation advances while you are offline, and eggs with higher IVs generally take longer. Put the nest on a supporting block. Scaffolding lets you stack nests vertically.
 
