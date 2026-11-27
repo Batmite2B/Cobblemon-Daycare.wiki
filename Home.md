@@ -1,6 +1,6 @@
 CobbleNursery adds Pokémon breeding and egg incubation to Cobblemon. It is made for **Minecraft 1.21.1**, **Fabric**, and **Cobblemon 1.8.x**.
 
-**[Player guide](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md) · [Guía en español](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guia.md)**
+**[Player guide](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide) · [Guía en español](https://github.com/Batmite2B/CobbleNursery/wiki/Gu%C3%ADa-en-espa%C3%B1ol)**
 
 ## Your first hatchling
 
@@ -14,11 +14,11 @@ CobbleNursery adds Pokémon breeding and egg incubation to Cobblemon. It is made
 
 | Topic | What you’ll learn |
 | --- | --- |
-| [Recipes and where to find a terminal](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md#find-or-craft-a-nursery) | How to get a Nursery Terminal and an Incubation Nest. |
-| [Egg Groups and Ditto](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md#egg-groups-and-ditto) | How to choose compatible parents and when Ditto can help. |
-| [Stats and inheritance](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md#stats-and-inheritance) | How IVs, Power Items, and Egg Moves work. |
-| [Habitats and progress](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md#habitats-and-progress) | How to unlock more habitats with Relic Coins. |
-| [Incubation nests](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md#incubation-nests) | How shelter, light, and a caregiver can speed up incubation. |
-| [Hopper automation](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/Guide.md#hopper-automation) | How to send eggs to storage or a nest. |
+| [Recipes and where to find a terminal](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide#find-or-craft-a-nursery) | How to get a Nursery Terminal and an Incubation Nest. |
+| [Egg Groups and Ditto](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide#egg-groups-and-ditto) | How to choose compatible parents and when Ditto can help. |
+| [Stats and inheritance](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide#stats-and-inheritance) | How IVs, Power Items, and Egg Moves work. |
+| [Habitats and progress](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide#habitats-and-progress) | How to unlock more habitats with Relic Coins. |
+| [Incubation nests](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide#incubation-nests) | How shelter, light, and a caregiver can speed up incubation. |
+| [Hopper automation](https://github.com/Batmite2B/CobbleNursery/wiki/Player-Guide#hopper-automation) | How to send eggs to storage or a nest. |
 
 If you find a bug or have an idea for an addon, [open an issue](https://github.com/Batmite2B/CobbleNursery/issues).
