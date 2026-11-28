@@ -1,6 +1,4 @@
-# Player Guide
 
-**Minecraft 1.21.1 · Fabric · Cobblemon 1.8.x**
 
 [Guía en español](https://github.com/Batmite2B/Cobblemon-Daycare/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
 
