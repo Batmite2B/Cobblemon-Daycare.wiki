@@ -1,6 +1,6 @@
 
 
-[Guía en español](https://github.com/Batmite2B/Cobblemon-Daycare/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
+[Spanish?](https://github.com/Batmite2B/Cobblemon-Daycare/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
 
 ## Find or craft a nursery
 
