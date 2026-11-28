@@ -2,15 +2,15 @@
 
 **Minecraft 1.21.1 · Fabric · Cobblemon 1.8.x**
 
-[Guía en español](https://github.com/Batmite2B/CobbleNursery/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
+[Guía en español](https://github.com/Batmite2B/Cobblemon-Daycare/wiki/Gu%C3%ADa-en-espa%C3%B1ol)
 
 ## Find or craft a nursery
 
 Look for a Nursery Terminal in Cobblemon Pokémon Centers, or craft one with 4 iron ingots, 2 redstone dust, 1 copper ingot, 1 smooth stone, and a Cobblemon Monitor. See [Incubation Nests](#incubation-nests) for the nest recipe.
 
-![Nursery Terminal with its screen on](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-in-world.png)
+![Nursery Terminal with its screen on](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/terminal-in-world.png)
 
-![Nursery Terminal recipe in the 3 × 3 crafting grid](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/terminal-recipe.png)
+![Nursery Terminal recipe in the 3 × 3 crafting grid](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/terminal-recipe.png)
 
 ## Your first hatchling
 
@@ -18,7 +18,7 @@ Look for a Nursery Terminal in Cobblemon Pokémon Centers, or craft one with 4 i
 2. Press **Start**, then collect eggs from the egg slot. The left panel previews the offspring.
 3. Put an egg in a nest. Right-click it to check the timer or collect the hatchling.
 
-![Togepi in the offspring preview, two parents in the habitat, and one egg in the collection slot beside Stop](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/first-hatchling.png)
+![Togepi in the offspring preview, two parents in the habitat, and one egg in the collection slot beside Stop](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/first-hatchling.png)
 
 ## Egg Groups and Ditto
 
@@ -26,11 +26,11 @@ Hover over a Pokémon in the terminal to see its Egg Groups. Pair a male and a f
 
 **Example:** Male Pikachu and female Eevee share Field.
 
-![Pikachu and Eevee in the habitat, with Field shown in Eevee’s details](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-pair.png)
+![Pikachu and Eevee in the habitat, with Field shown in Eevee’s details](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/egg-group-pair.png)
 
 Ditto can breed with an eligible Pokémon regardless of sex or Egg Group, but not with another Ditto. The offspring comes from the other Pokémon’s line. **Example:** Ditto and Pikachu produce Pichu.
 
-![Ditto and Pikachu in the habitat with Pichu in the offspring preview](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/egg-group-ditto.png)
+![Ditto and Pikachu in the habitat with Pichu in the offspring preview](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/egg-group-ditto.png)
 
 ## Stats and inheritance
 
@@ -38,18 +38,18 @@ Each stat has an IV from 0 to 31. Higher IVs improve that stat.
 
 - **Power Items** set a minimum for the matching stat based on the holder’s IV. Use the arrow on the left panel to see the offspring’s **Minimum IVs**.
 
-  ![All six Power Items shown in inventory slots](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-items.png)
+  ![All six Power Items shown in inventory slots](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/power-items.png)
 
   *Left to right: Power Weight (HP), Power Bracer (Attack), Power Belt (Defense), Power Lens (Sp. Atk), Power Band (Sp. Def), Power Anklet (Speed).*
 
   **Example:** An Eevee with 12 HP IV holds a Power Weight, so its eggs can roll 12–31 HP IV. If one hatches with 24, the minimum stays at 12 until you use that hatchling as a parent and give it the Power Weight. Changing parents or items does not affect eggs you already have.
 
-  ![Eevee holds a Power Weight, and the offspring preview shows 12 HP under Minimum IVs](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/power-weight-minimum-ivs.png)
+  ![Eevee holds a Power Weight, and the offspring preview shows 12 HP under Minimum IVs](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/power-weight-minimum-ivs.png)
 
 - **Destiny Knot** increases parental IV inheritance from three stats to five.
 - **Everstone** passes down the holder’s nature. If both parents hold one and their natures differ, either can pass down.
 
-  ![Destiny Knot on the left and Everstone on the right](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/destiny-knot-everstone.png)
+  ![Destiny Knot on the left and Everstone on the right](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/destiny-knot-everstone.png)
 
 - **Egg Moves:** the terminal previews up to four eligible moves known by the parents.
 - **Ability and Poké Ball** can pass down, but the preview does not guarantee an ability.
@@ -58,13 +58,13 @@ Each stat has an IV from 0 to 31. Higher IVs improve that stat.
 
 You start with habitat I. Each unlocked habitat can run its own pair. Select a locked tab to see its price; see [Server configuration](#server-configuration) for the defaults and how to change them. A heart means breeding is active; an exclamation mark means the egg tray needs attention.
 
-![Preview of the locked Ocean habitat at its default price of 64 Relic Coins](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/locked-ocean-habitat.png)
+![Preview of the locked Ocean habitat at its default price of 64 Relic Coins](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Incubation Nests
 
 Put a hay bale in the center of the crafting grid and seven sticks around it, leaving the top-middle slot empty.
 
-![Incubation Nest recipe with a hay bale in the center, seven sticks around it, and the top-middle slot empty](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/incubation-nest-recipe.png)
+![Incubation Nest recipe with a hay bale in the center, seven sticks around it, and the top-middle slot empty](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/incubation-nest-recipe.png)
 
 A nest holds up to four eggs by default. Eggs with higher IVs take longer. Nests need support underneath; use scaffolding to stack them. The base timer runs offline.
 
@@ -80,11 +80,11 @@ Right-click an incubating egg to check and activate any bonuses it qualifies for
 
 **Shelter example:** a solid roof and fences on both sides and the back leave the front open.
 
-![Open-front barn with roof and fences on three sides](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-example.png)
+![Open-front barn with roof and fences on three sides](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-example.png)
 
-[See the Shelter +15% bonus in game](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-active.png).
+[See the Shelter +15% bonus in game](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/66b7c98dc58aee35f64935625e1992b70595e517/docs/screenshots/nest-shelter-active.png).
 
-![Incubation nests with eggs and a stacked scaffolding setup](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/stacked-incubation.png)
+![Incubation nests with eggs and a stacked scaffolding setup](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/stacked-incubation.png)
 
 ## Hopper automation
 
@@ -94,11 +94,11 @@ Route eggs to storage or an Incubation Nest. If a nest already has eggs, the inc
 
 | Export off | Export on |
 | --- | --- |
-| ![Hopper with a red X](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/hopper-off.png) | ![Hopper with a green check mark](https://raw.githubusercontent.com/Batmite2B/CobbleNursery/main/docs/screenshots/hopper-on.png) |
+| ![Hopper with a red X](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/hopper-off.png) | ![Hopper with a green check mark](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/hopper-on.png) |
 
 ## Server configuration
 
-Edit `config/cobblenursery.json` on the server, or in your instance for singleplayer. Restart the server or reopen the world to apply changes.
+Edit `config/cobblemondaycare.json` on the server, or in your instance for singleplayer. Restart the server or reopen the world to apply changes.
 
 | Setting | What it controls | Default |
 | --- | --- | --- |
@@ -120,6 +120,6 @@ Set a habitat price to `0` to make it free. Habitats still unlock in order.
 }
 ```
 
-[Default config](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/cobblenursery.example.json) · [Setting names and ranges](https://github.com/Batmite2B/CobbleNursery/blob/main/docs/habitat-unlock-costs.md)
+[Default config](https://github.com/Batmite2B/Cobblemon-Daycare/blob/main/docs/cobblemondaycare.example.json) · [Setting names and ranges](https://github.com/Batmite2B/Cobblemon-Daycare/blob/main/docs/habitat-unlock-costs.md)
 
-If you find a bug or have an idea for an addon, [open an issue](https://github.com/Batmite2B/CobbleNursery/issues).
+If you find a bug or have an idea for an addon, [open an issue](https://github.com/Batmite2B/Cobblemon-Daycare/issues).
