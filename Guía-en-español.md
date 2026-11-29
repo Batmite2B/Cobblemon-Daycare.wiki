@@ -40,6 +40,10 @@ Cada atributo tiene un IV de 0 a 31. Cuanto más alto sea el IV, mayor será ese
 
   **Ejemplo:** Una Eevee con 12 IV en PS lleva la Pesa recia. Sus huevos pueden salir con 12 a 31 en PS. Si nace una cría con 24, el mínimo sigue en 12 hasta que uses esa cría como progenitora y le equipes la Pesa recia. Cambiar la pareja o los objetos no afecta los huevos que ya tienes.
 
+  Los IVs mínimos que hereda una cría pasan a su descendencia aunque no lleve el objeto recio correspondiente. Así puedes fijar Velocidad en la siguiente generación sin perder el mínimo de PS que ya conseguiste.
+
+  Si cada progenitor lleva un objeto recio distinto, se fijan los mínimos de ambos atributos. Si llevan el mismo, se aplica el mayor mínimo para ese atributo.
+
   ![Eevee lleva la Pesa recia y la vista previa muestra 12 en PS (HP) bajo IVs mínimos (Minimum IVs)](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/power-weight-minimum-ivs.png)
 
 - **Lazo Destino:** aumenta de tres a cinco los atributos que pueden heredar IV de los padres.
