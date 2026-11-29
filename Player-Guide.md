@@ -42,6 +42,10 @@ Each stat has an IV from 0 to 31. Higher IVs improve that stat.
 
   **Example:** An Eevee with 12 HP IV holds a Power Weight, so its eggs can roll 12–31 HP IV. If one hatches with 24, the minimum stays at 12 until you use that hatchling as a parent and give it the Power Weight. Changing parents or items does not affect eggs you already have.
 
+  Inherited minimum IVs pass from a hatchling to its own offspring, even when it no longer holds the matching Power Item. For example, you can set a Speed minimum in the next generation without losing the HP minimum you already secured.
+
+  If the parents hold different Power Items, both stats get a minimum. If both parents hold the same Power Item, the higher minimum applies to that stat.
+
   ![Eevee holds a Power Weight, and the offspring preview shows 12 HP under Minimum IVs](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/power-weight-minimum-ivs.png)
 
 - **Destiny Knot** increases parental IV inheritance from three stats to five.
