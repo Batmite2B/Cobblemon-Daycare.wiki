@@ -56,11 +56,19 @@ Each stat has an IV from 0 to 31. Higher IVs improve that stat.
 - **Egg Moves:** the terminal previews up to four eligible moves known by the parents.
 - **Ability and Poké Ball** can pass down, but the preview does not guarantee an ability.
 
+## Masuda Method
+
+Breed compatible Pokémon with different original player trainers (OTs) to increase the chance of a shiny offspring. Both parents must have a known player OT. The terminal displays the boosted shiny odds beneath the breeding status. By default, the method gives six shiny rolls: approximately **1 in 683** instead of 1 in 4096. A shiny parent alone does not guarantee a shiny offspring.
+
+## Mirror Herb
+
+Give a Mirror Herb to the Pokémon that will learn the move, and place it with a Pokémon that already knows an eligible Egg Move. The recipient must have an empty active move slot. Press **Teach** in the terminal to learn one eligible move at a time. The Pokémon do not need to be compatible for breeding, and the Mirror Herb is not consumed.
+
 ## Habitats and progress
 
 You start with habitat I. Each unlocked habitat can run its own pair. Select a locked tab to see its price; see [Server configuration](#server-configuration) for the defaults and how to change them. A heart means breeding is active; an exclamation mark means the egg tray needs attention.
 
-![Preview of the locked Ocean habitat at its default price of 64 Relic Coins](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/locked-ocean-habitat.png)
+![Preview of the locked Ocean habitat showing an unlock price](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Incubation Nests
 
@@ -104,13 +112,13 @@ Edit `config/cobblemondaycare.json` on the server, or in your instance for singl
 
 | Setting | What it controls | Default |
 | --- | --- | --- |
-| Habitat unlocks | Payment item and prices for habitats II–IV | Relic Coins: 64 / 128 / 192 |
-| `breeding` | Egg timer, storage per habitat, Ditto, shiny odds | 5 min, 8 eggs, Ditto on, 1 in 4096 |
+| Habitat unlocks | Payment item and prices for habitats II–IV | Relic Coins: 16 / 32 / 64 |
+| `breeding` | Egg timer, storage per habitat, Ditto, shiny odds | 5 min, 8 eggs, Ditto on, 1 in 4096; 6 Masuda rolls |
 | `incubation` | Time per 31 total IV points, minimum time, eggs per nest | 3 min, 1 min, 4 eggs |
 | `bonuses` | Boosts, block light and eligible caregivers | [Incubation bonus table](#incubation-nests) |
 | `automation` | Hopper export at the terminal and intake at the nest | Both allowed |
 
-Set a habitat price to `0` to make it free. Habitats still unlock in order.
+Set a habitat price to `0` to make it free. Habitats still unlock in order. Existing configs keep their configured prices. Set `breeding.masudaRolls` to 1 to disable the Masuda bonus (valid range: 1–64).
 
 **Example:** charge emeralds and produce an egg every three minutes.
 
