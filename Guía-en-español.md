@@ -54,11 +54,19 @@ Cada atributo tiene un IV de 0 a 31. Cuanto más alto sea el IV, mayor será ese
 - **Movimientos huevo:** la terminal muestra hasta cuatro movimientos compatibles que conocen los padres.
 - **Habilidad y Poké Ball:** pueden heredarse, pero la vista previa no garantiza una habilidad concreta.
 
+## Método Masuda
+
+Cría Pokémon compatibles de distintos entrenadores originales (EO) para aumentar la probabilidad de obtener una cría shiny. Los dos Pokémon deben tener un entrenador original que sea un jugador conocido. La terminal muestra la probabilidad mejorada debajo del estado de la crianza. Por defecto, se realizan seis tiradas shiny: aproximadamente **1 entre 683** en lugar de 1 entre 4096. Un Pokémon shiny no garantiza que su cría también lo sea.
+
+## Hierba Copia (Mirror Herb)
+
+Equipa la Hierba Copia al Pokémon que aprenderá el movimiento y colócalo junto a otro Pokémon que conozca un movimiento huevo válido. El receptor debe tener un espacio libre entre sus movimientos activos. Pulsa **Enseñar** en la terminal para aprender un movimiento válido a la vez. No es necesario que los Pokémon sean compatibles para criar y la Hierba Copia no se consume.
+
 ## Patios y progreso
 
 Empiezas con el patio I. Cada patio desbloqueado admite su propia pareja. Selecciona un patio bloqueado para ver su precio; los valores por defecto están en [Configuración del servidor](#configuración-del-servidor). El corazón indica que hay crianza activa y el signo de exclamación avisa que toca recoger huevos.
 
-![Vista previa del patio Océano bloqueado con el precio predeterminado de 64 monedas reliquia](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/locked-ocean-habitat.png)
+![Vista previa del precio de desbloqueo del patio Océano](https://raw.githubusercontent.com/Batmite2B/Cobblemon-Daycare/main/docs/screenshots/locked-ocean-habitat.png)
 
 ## Nidos de Incubación
 
@@ -102,13 +110,13 @@ Edita `config/cobblemondaycare.json` en el servidor o en tu instancia si juegas 
 
 | Ajuste | Qué controla | Por defecto |
 | --- | --- | --- |
-| Desbloqueo de patios | Moneda y precios de los patios II–IV | Monedas reliquia: 64 / 128 / 192 |
-| `breeding` | Tiempo por huevo, cupo por patio, Ditto y probabilidad shiny | 5 min, 8 huevos, Ditto permitido, 1 entre 4096 |
+| Desbloqueo de patios | Moneda y precios de los patios II–IV | Monedas reliquia: 16 / 32 / 64 |
+| `breeding` | Tiempo por huevo, cupo por patio, Ditto y probabilidad shiny | 5 min, 8 huevos, Ditto permitido, 1 entre 4096; 6 tiradas Masuda |
 | `incubation` | Tiempo por cada 31 puntos de IV, mínimo y huevos por nido | 3 min, 1 min, 4 huevos |
 | `bonuses` | Bonos, luz de bloque y requisitos de cuidador | [Tabla de bonos](#nidos-de-incubación) |
 | `automation` | Salida por tolva de la terminal y entrada al nido | Ambas permitidas |
 
-Pon el precio en `0` para que ese patio sea gratis. El orden de desbloqueo no cambia.
+Pon el precio en `0` para que ese patio sea gratis. El orden de desbloqueo no cambia. Las configuraciones existentes conservan sus precios. Ajusta `breeding.masudaRolls` a 1 para desactivar la bonificación Masuda (rango: 1–64).
 
 **Ejemplo:** cobrar esmeraldas y producir un huevo cada tres minutos.
 
